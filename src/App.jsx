@@ -40,7 +40,7 @@ const slides = [
   { type: "problem", num: 7,  level: "MEDIUM", topic: "Binomial Theorem",   problem: "Find the term independent of x in:\n(x² + 1/x)⁶",                                               formula: "General term: ⁶Cᵣ · x^(12−3r)", answer: "Constant term = 15" },
   { type: "problem", num: 8,  level: "HARD",   topic: "Proof by Induction", problem: "Prove by mathematical induction:\n∑ᵣ₌₁ⁿ r² = n(n+1)(2n+1) / 6",                               formula: "Base case → Assume k → Prove k+1", answer: "Full proof required ✓" },
   { type: "problem", num: 9,  level: "HARD",   topic: "Geometric Series",   problem: "S∞ = 16 and S₃ = 14.\nFind all possible values\nof the first term a.",                          formula: "Two equations, two unknowns",     answer: "a = 8  or  a = 64/5" },
-  { type: "problem", num: 10, level: "HARD",   topic: "Logarithms",         problem: "Solve:\nlog₃(x) · log₉(x) = 4",                                                                 formula: "log₉(x) = log₃(x) / 2",         answer: "x = 81" },
+  { type: "problem", num: 10, level: "HARD",   topic: "Logarithms",         problem: "Solve:\nlog₃(x) · log₉(x) = 4",                                                                 formula: "log₉(x) = log₃(x) / 2",         answer: "x = 3^(2√2) ≈ 43.5" },
   { type: "end", cta: "Save this post.\nCome back tomorrow.", next: "Day 2: Functions & Graphs" },
 ];
 
